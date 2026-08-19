@@ -69,7 +69,7 @@ yfinance
 Pandas is used for organizing and analyzing financial data, NumPy is used for numerical calculations, Matplotlib is used to create visualizations, and yfinance is used to retrieve historical market data.
 Installation
 To download the project, clone the repository using:
-git clone https://github.com/durgaganeshyallabandi-maker/stock-risk-return-analyzer.git
+git clone https://github.com/durgaganeshyallabandi-maker/Stock-Risk-and-Return-Analyzer-Python.git
 Then enter the project directory:
 cd stock-risk-return-analyzer
 Install the required Python packages:
