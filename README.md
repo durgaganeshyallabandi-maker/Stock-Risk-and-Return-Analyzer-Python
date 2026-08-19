@@ -1,4 +1,8 @@
 # Stock-Risk-and-Return-Analyzer-Python
+Quick Description: 
+This Python stock analyzer is used to assess stocks’ past performance and risk. It evaluates stocks’ returns, volatility, Sharpe ratio, drawdowns, beta, annualized volatility and returns, and correlation. The script can also plot several figures, such as risk-return comparison, normalized prices, returns distribution, and correlation heatmap.
+
+Detailed Description:
 Stock Risk & Return Analyzer is a Python-based quantitative finance project that analyzes historical stock performance, risk, and relationships between securities using real market data.
 The program retrieves one year of historical price data using yfinance, calculates several financial metrics, and creates visualizations that make it easier to compare the risk and performance of different stocks.
 Features
